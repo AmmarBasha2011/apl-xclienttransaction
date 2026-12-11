@@ -1,0 +1,20 @@
+{
+  "name": "xclienttransaction",
+  "package": "xclienttransaction",
+  "version": "1.0.0",
+  "title": "مكتبة xclienttransaction للغة APL",
+  "description": "مكتبة x_client_transaction للغة APL. كلمات عربية للغة APL تلف حزمة x_client_transaction.",
+  "entry": "xclienttransaction_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "xclienttransaction"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "xclienttransaction"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-xclienttransaction"
+}
