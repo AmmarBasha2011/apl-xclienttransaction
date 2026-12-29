@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة xclienttransaction للغة APL
 
 مكتبة x_client_transaction للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `x_client_transaction`.
